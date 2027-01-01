@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=80&lines=Web+Developer+%7C+App+Developer;UI%2FUX+Designer+%7C+Cloud+Enthusiast;Turning+ideas+into+reality+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=130&lines=Web+Developer+%7C+App+Developer;UI%2FUX+Designer+%7C+Cloud+Enthusiast;Turning+ideas+into+reality+%E2%9C%A8" alt="Typing SVG" />
 
 <br/>
 
