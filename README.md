@@ -27,23 +27,27 @@
 
 ## ⚡ About Me
 
-```typescript
-const akaz = {
-  name: "𝘼𝙠𝙖𝙕𝙯",
-  role: ["Developer", "Designer", "Creator"],
-  focus: ["Web", "Apps", "Cloud", "Automation"],
-  stack: ["JavaScript", "Python", "React", "Node.js"],
-  motto: "Build. Break. Learn. Repeat.",
-  funFact: "I debug better at 2 AM with coffee ☕",
-};
-```
+<div align="center">
 
-- 🔭 Currently building cool things
-- 🌱 Exploring cloud & automation
-- 🎨 Designing clean, modern interfaces
-- 🤝 Open to collaborations
-- 💬 Ask me about web, apps & design
-- 📫 Reach me on [Telegram](https://t.me/akaz_z24)
+> 💡 **Turning ideas into clean code and beautiful interfaces.**
+
+</div>
+
+I'm **𝘼𝙠𝙖𝙕𝙯** — a passionate developer and designer who loves building modern web apps, sleek mobile experiences, and smart automation that makes life easier.
+
+| 🚀 **Building** | 🎨 **Designing** | ☁️ **Exploring** | 🤝 **Open to** |
+|:---:|:---:|:---:|:---:|
+| Websites, apps & bots | Clean UI/UX with Figma & Canva | Cloud, DevOps & automation | Collaborations & cool projects |
+
+<div align="center">
+
+`Build` · `Break` · `Learn` · `Repeat`
+
+> ⚡ **Fun fact:** I turn coffee into code and bugs into features ☕→✨
+
+📫 Reach me on [Telegram](https://t.me/akaz_z24)
+
+</div>
 
 ---
 
