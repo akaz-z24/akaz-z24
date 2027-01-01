@@ -27,10 +27,6 @@
 
 ## ⚡ About Me
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
 ```typescript
 const akaz = {
   name: "𝘼𝙠𝙖𝙕𝙯",
@@ -42,19 +38,12 @@ const akaz = {
 };
 ```
 
-</td>
-<td width="45%" valign="top">
-
 - 🔭 Currently building cool things
 - 🌱 Exploring cloud & automation
 - 🎨 Designing clean, modern interfaces
 - 🤝 Open to collaborations
 - 💬 Ask me about web, apps & design
 - 📫 Reach me on [Telegram](https://t.me/akaz_z24)
-
-</td>
-</tr>
-</table>
 
 ---
 
