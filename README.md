@@ -69,7 +69,7 @@ I'm **𝘼𝙠𝙖𝙕𝙯** — a passionate developer and designer who loves b
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,python,html,css,powershell,react,nodejs,firebase,mongodb,mysql,postgres,sqlite,gcp,cloudflare,nginx,docker,figma,canva,git,github,vscode&perline=11&theme=dark" alt="Tech Stack Icons" />
+<img src="https://skillicons.dev/icons?i=java,js,python,html,css,powershell,react,nodejs,firebase,mongodb,mysql,postgres,sqlite,gcp,cloudflare,nginx,docker,figma,git,github,vscode&perline=11&theme=dark" alt="Tech Stack Icons" />
 
 <br/><br/>
 
@@ -115,17 +115,7 @@ I'm **𝘼𝙠𝙖𝙕𝙯** — a passionate developer and designer who loves b
 
 <div align="center">
 
-<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akaz-z24&theme=tokyonight" alt="Profile Details" />
-
-<br/>
-
-<img width="48%" src="https://github-readme-stats.shion.dev/api?username=akaz-z24&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&icon_color=8B5CF6" alt="GitHub Stats" />
-<img width="48%" src="https://streak-stats.demolab.com/?user=akaz-z24&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br/>
-
-<img width="48%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=akaz-z24&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=akaz-z24&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
+<img width="100%" src="https://raw.githubusercontent.com/akaz-z24/akaz-z24/main/assets/stats-3d.svg" alt="AkazZ GitHub Analytics — 3D Dashboard" />
 
 </div>
 
